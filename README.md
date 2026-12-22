@@ -21,6 +21,8 @@ Backend-leaning developer who builds full projects end-to-end — from a FastAPI
 
 ![Adhithya's GitHub stats](https://github-readme-stats.vercel.app/api?username=AdhiHub&show_icons=true&hide_border=true&theme=default)
 
+![Adhithya's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=AdhiHub&hide_border=true&theme=minimal)
+
 ## Reach me
 
 <!-- Add your email / LinkedIn / portfolio link here -->
