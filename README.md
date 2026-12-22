@@ -1,11 +1,5 @@
 # Hi, I'm Adhithya 👋
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake.svg">
-  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake.svg">
-</picture>
-
 Backend-leaning developer who builds full projects end-to-end — from a FastAPI service and its test suite to the data pipeline and frontend in front of it. Currently sharpening my security fundamentals alongside everyday web development.
 
 ## What I've built
@@ -27,11 +21,16 @@ Backend-leaning developer who builds full projects end-to-end — from a FastAPI
 
 ![Adhithya's GitHub stats](https://github-readme-stats.vercel.app/api?username=AdhiHub&show_icons=true&hide_border=true&theme=default)
 
-![Adhithya's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=AdhiHub&hide_border=true&theme=minimal)
-
 ## Reach me
 
 <!-- Add your email / LinkedIn / portfolio link here -->
 
 ---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake.svg">
+</picture>
+
 ⭐️ Browse all my [repositories](https://github.com/AdhiHub?tab=repositories)
