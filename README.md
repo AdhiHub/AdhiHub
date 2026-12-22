@@ -60,14 +60,12 @@ Improving by experimenting, solving problems, and shipping projects.
 <table>
 <tr>
 <td width="50%" valign="top">
-↗ Project spotlight 01
-Choose a repository to feature
-Add a real project name and one sentence explaining what it does.
+↗ <a href="https://github.com/AdhiHub/friendly-companion">Friendly Companion</a>
+A local-first AI companion app (FastAPI + voice) with a full test suite and Tanglish conversation support.
 </td>
 <td width="50%" valign="top">
-↗ Project spotlight 02
-Show another piece of work
-Highlight a website, tool, experiment, or application you have actually built.
+↗ <a href="https://github.com/AdhiHub/ksp-crime-analytics-platform">KSP Crime Analytics Platform</a>
+A geospatial crime analytics dashboard with ML risk scoring, built for the KSP Datathon 2026.
 </td>
 </tr>
 </table>
