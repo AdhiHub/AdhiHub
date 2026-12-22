@@ -1,5 +1,11 @@
 # Hi, I'm Adhithya 👋
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake.svg">
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/AdhiHub/AdhiHub/output/github-contribution-grid-snake.svg">
+</picture>
+
 Backend-leaning developer who builds full projects end-to-end — from a FastAPI service and its test suite to the data pipeline and frontend in front of it. Currently sharpening my security fundamentals alongside everyday web development.
 
 ## What I've built
